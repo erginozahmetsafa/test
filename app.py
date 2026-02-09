@@ -48,4 +48,4 @@ if query:
 with st.sidebar:
     st.header("How to work?")
     st.write("Sample Queries:")
-    st.code("person\nctruck\ndog")
+    st.code("person\ntruck\ndog")
